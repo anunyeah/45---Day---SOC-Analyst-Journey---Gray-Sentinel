@@ -1,0 +1,41 @@
+🎯 Today's Learning Objectives
+
+Understand what zero-day vulnerabilities are.
+
+Differentiate between vulnerabilities, exploits and payloads.
+
+Understand the concept of vulnerability weaponisation.
+
+Explore how attackers exploit software weaknesses.
+
+Understand how SOC Analysts detect and investigate exploitation attempts.
+
+1. What is a Zero Day vulnerability?
+A zero-day vulnerability is a software security weakness for which the vendor has had zero days  to address after becoming aware of it.
+
+It can be particularly dangerous when attackers discover and exploit it before a security patch is available.
+
+2. Important Concepts:
+Vulnerability - A weakness in software or a system
+Exploit - A method of taking advantage of a vulnerability
+Payload - Code or action delivered through an exploit
+RCE - Remote Code Execution
+CVE - Common Vulnerabilities & Exposures
+Path traversal - Accessing files outside an intended directory
+Cron Injection - Abusing scheduled tasks to execute malicious commands
+Reverse shell - A connection initiated from a compromised system back to an external machine
+
+What is vulnerability weaponisation?
+Weaponisation involves turning knowledge of a vulnerability into a usable attack technique.
+A simplified attack chain:
+1. Vulnerability discovery
+2. Vulnerability research
+3. Exploit development
+4. Payload delivery
+5. Execution and potential persistence
+
+Practical Assignment Overview:
+CVE-2026-59310
+VMWare vCenter Path Traversal ->RCE - unauthenticated attackers can write cron jobs via syslog
+
+
